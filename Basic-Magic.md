@@ -1,0 +1,1 @@
+write somthing about basic magic
